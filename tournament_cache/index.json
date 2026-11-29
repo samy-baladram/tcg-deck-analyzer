@@ -2389,10 +2389,12 @@
     "6afa7795ee43ef7891475ee6",
     "6b06e88ee0b5cca158bbd22a",
     "6b0aa03ae0b5cca158bbf6bc",
-    "6b0a02bce0b5cca158bbefd4"
+    "6b0a02bce0b5cca158bbefd4",
+    "6b0b1a9aada8eea1c94d4f25",
+    "6afe2cad9c256f7bbd23fb2a"
   ],
-  "last_updated": 1795901636,
-  "total_tournaments": 2390,
+  "last_updated": 1795920634,
+  "total_tournaments": 2392,
   "tournaments_by_path": {
     "2025/06/12": [
       "68425e2827d8bc24cf24e4cb",
@@ -5889,7 +5891,8 @@
       "6afa63f7b2fccaf0272d3ad9",
       "6af8e641ee43ef7891474d68",
       "6afc9cadee43ef78914772d7",
-      "6afec2a62b9e244e6cee5484"
+      "6afec2a62b9e244e6cee5484",
+      "6afe2cad9c256f7bbd23fb2a"
     ],
     "2026/11/19": [
       "6ae605e6ae67092a4073fd99"
@@ -5931,7 +5934,8 @@
     ],
     "2026/11/28": [
       "6b0aa03ae0b5cca158bbf6bc",
-      "6b0a02bce0b5cca158bbefd4"
+      "6b0a02bce0b5cca158bbefd4",
+      "6b0b1a9aada8eea1c94d4f25"
     ]
   }
 }
