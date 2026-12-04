@@ -1,0 +1,237 @@
+{
+  "tournament_id": "6aee48f7c931f53978d950e3",
+  "name": "\ud83c\udde7\ud83c\uddf7 Hit Circuit #1 | TCG Pocket",
+  "timestamp": 1794614400000,
+  "format": "Standard",
+  "player_count": 38,
+  "players": [
+    {
+      "placement": 1,
+      "player_name": "\ud835\udde8\ud835\udde1\ud835\udddf | Pedro Paulo",
+      "record": "9 - 1 - 0",
+      "archetype": null
+    },
+    {
+      "placement": 2,
+      "player_name": "Luiz Filipe",
+      "record": "9 - 1 - 0",
+      "archetype": null
+    },
+    {
+      "placement": 3,
+      "player_name": "\ud835\uddd5\ud835\udde7\ud835\uddda | Lucas Costa",
+      "record": "6 - 3 - 0",
+      "archetype": null
+    },
+    {
+      "placement": 4,
+      "player_name": "\ud835\uddd6\ud835\uddd4\ud835\udde2\ud835\udde6 | Marcel Petines",
+      "record": "6 - 3 - 0",
+      "archetype": null
+    },
+    {
+      "placement": 5,
+      "player_name": "\ud835\udddc\ud835\udde0\ud835\udde2 | Theodoro Melo",
+      "record": "5 - 3 - 0",
+      "archetype": null
+    },
+    {
+      "placement": 6,
+      "player_name": "Jo\u00e3o Duarte",
+      "record": "5 - 3 - 0",
+      "archetype": null
+    },
+    {
+      "placement": 7,
+      "player_name": "\ud835\uddd5\ud835\udde7\ud835\uddda | Agner Siqueira",
+      "record": "5 - 3 - 0",
+      "archetype": null
+    },
+    {
+      "placement": 8,
+      "player_name": "Alexandre Galdino",
+      "record": "4 - 3 - 1",
+      "archetype": null
+    },
+    {
+      "placement": 9,
+      "player_name": "\ud835\udde6\ud835\uddd7\ud835\uddd8 | Jhon Lenon",
+      "record": "4 - 2 - 1",
+      "archetype": null
+    },
+    {
+      "placement": 10,
+      "player_name": "\ud835\udddc\ud835\udde0\ud835\udde2 | Edson Barbosa",
+      "record": "4 - 3 - 0",
+      "archetype": null
+    },
+    {
+      "placement": 11,
+      "player_name": "\ud835\uddd5\ud835\udde7\ud835\uddda | Nathan Rodrigues",
+      "record": "4 - 3 - 0",
+      "archetype": null
+    },
+    {
+      "placement": 12,
+      "player_name": "\ud835\uddd6\ud835\uddd4\ud835\udde2\ud835\udde6 | Carlos Eduardo",
+      "record": "4 - 3 - 0",
+      "archetype": null
+    },
+    {
+      "placement": 13,
+      "player_name": "Khaiky Rodrigues",
+      "record": "4 - 3 - 0",
+      "archetype": null
+    },
+    {
+      "placement": 14,
+      "player_name": "Damon Silva",
+      "record": "4 - 3 - 0",
+      "archetype": null
+    },
+    {
+      "placement": 15,
+      "player_name": "Robson Rodrigues",
+      "record": "4 - 3 - 0",
+      "archetype": null
+    },
+    {
+      "placement": 16,
+      "player_name": "Ewerton Josepher",
+      "record": "3 - 3 - 1",
+      "archetype": null
+    },
+    {
+      "placement": 17,
+      "player_name": "H\u00e9lio Assun\u00e7\u00e3o",
+      "record": "3 - 3 - 1",
+      "archetype": null
+    },
+    {
+      "placement": 18,
+      "player_name": "Gabriel Furquim",
+      "record": "3 - 4 - 0",
+      "archetype": null
+    },
+    {
+      "placement": 19,
+      "player_name": "\ud835\uddd6\ud835\uddd4\ud835\udde2\ud835\udde6 | Alan Ot\u00e1vio",
+      "record": "3 - 4 - 0",
+      "archetype": null
+    },
+    {
+      "placement": 20,
+      "player_name": "Marcos Moreno",
+      "record": "2 - 4 - 1",
+      "archetype": null
+    },
+    {
+      "placement": 21,
+      "player_name": "Francisco Bento",
+      "record": "2 - 4 - 1",
+      "archetype": null
+    },
+    {
+      "placement": 22,
+      "player_name": "Leonardo Vezz\u00e1",
+      "record": "2 - 5 - 0",
+      "archetype": null
+    },
+    {
+      "placement": 23,
+      "player_name": "Marcelo Meira",
+      "record": "2 - 5 - 0",
+      "archetype": null
+    },
+    {
+      "placement": 24,
+      "player_name": "\ud835\uddd5\ud835\udde7\ud835\uddda | Victor Correia",
+      "record": "1 - 5 - 1",
+      "archetype": null
+    },
+    {
+      "placement": 25,
+      "player_name": "Leonardo Reis",
+      "record": "1 - 5 - 1",
+      "archetype": null
+    },
+    {
+      "placement": 26,
+      "player_name": "Renan Azevedo",
+      "record": "1 - 5 - 1",
+      "archetype": null
+    },
+    {
+      "placement": 27,
+      "player_name": "Gustavo Pereira",
+      "record": "0 - 7 - 0",
+      "archetype": null
+    },
+    {
+      "placement": 28,
+      "player_name": "\ud835\uddd5\ud835\udde7\ud835\uddda | Matheus Yudi",
+      "record": "3 - 4 - 0drop",
+      "archetype": null
+    },
+    {
+      "placement": 29,
+      "player_name": "\ud835\uddd6\ud835\uddd4\ud835\udde2\ud835\udde6 | Anderson Aleixo",
+      "record": "2 - 3 - 0drop",
+      "archetype": null
+    },
+    {
+      "placement": 30,
+      "player_name": "\ud835\uddd5\ud835\udde7\ud835\uddda | Alexandre Xavier",
+      "record": "0 - 2 - 0drop",
+      "archetype": null
+    },
+    {
+      "placement": 31,
+      "player_name": "\ud835\uddd5\ud835\udde7\ud835\uddda | Leonan Ferreira",
+      "record": "2 - 3 - 0drop",
+      "archetype": null
+    },
+    {
+      "placement": 32,
+      "player_name": "Henrique Vieira",
+      "record": "0 - 3 - 0drop",
+      "archetype": null
+    },
+    {
+      "placement": 33,
+      "player_name": "\ud835\uddd5\ud835\udde7\ud835\uddda | Iago Cyriaco",
+      "record": "3 - 3 - 0drop",
+      "archetype": null
+    },
+    {
+      "placement": 34,
+      "player_name": "Felipe Brito",
+      "record": "1 - 4 - 1drop",
+      "archetype": null
+    },
+    {
+      "placement": 35,
+      "player_name": "\ud835\uddd5\ud835\udde7\ud835\uddda | Mickael Vin\u00edcius",
+      "record": "1 - 3 - 0drop",
+      "archetype": null
+    },
+    {
+      "placement": 36,
+      "player_name": "Jo\u00e3o Dutra",
+      "record": "0 - 4 - 0drop",
+      "archetype": null
+    },
+    {
+      "placement": 37,
+      "player_name": "\ud835\udde8\ud835\udde1\ud835\udddf | Thiago Prado",
+      "record": "3 - 2 - 0drop",
+      "archetype": null
+    },
+    {
+      "placement": 38,
+      "player_name": "\ud835\udde6\ud835\uddd7\ud835\uddd8 | Eleven Gomes",
+      "record": "0 - 2 - 0drop",
+      "archetype": null
+    }
+  ]
+}
