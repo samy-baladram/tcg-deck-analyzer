@@ -1,0 +1,33 @@
+{
+  "tournament_id": "6b0a0165ada8eea1c94d42d4",
+  "name": "\ud83c\udde7\ud83c\uddf7 Hit Evolution #2 | TCG Pocket",
+  "timestamp": 1796490000000,
+  "format": "Standard",
+  "player_count": 4,
+  "players": [
+    {
+      "placement": 1,
+      "player_name": "Bruno Mcdonald",
+      "record": "3 - 0 - 3",
+      "archetype": "mega-charizard-y-ex-b1a-entei-ex-a4a"
+    },
+    {
+      "placement": 2,
+      "player_name": "\ud835\uddd6\ud835\uddd4\ud835\udde2\ud835\udde6 | Anderson Aleixo",
+      "record": "2 - 1 - 3",
+      "archetype": "mega-altaria-ex-b1-greninja-a1"
+    },
+    {
+      "placement": 3,
+      "player_name": "\ud835\udddc\ud835\udde0\ud835\udde2 | Henrique Vieira",
+      "record": "1 - 1 - 3",
+      "archetype": "vespiquen-ex-b4-shuckle-ex-a4"
+    },
+    {
+      "placement": 4,
+      "player_name": "Alexandre Galdino",
+      "record": "1 - 1 - 3",
+      "archetype": "mega-charizard-y-ex-b1a-entei-ex-a4a"
+    }
+  ]
+}

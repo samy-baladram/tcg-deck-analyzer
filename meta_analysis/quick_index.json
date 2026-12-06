@@ -1,14 +1,14 @@
 {
-  "last_updated": 1796550952,
-  "total_tournaments": 2051,
+  "last_updated": 1796582020,
+  "total_tournaments": 2055,
   "format_distribution": {
-    "Standard": 1955,
+    "Standard": 1959,
     "STANDARD": 68,
     "NOEX": 28
   },
   "date_range": {
     "earliest": "2025-04-27",
-    "latest": "2026-12-05"
+    "latest": "2026-12-06"
   },
   "top_archetypes": [
     "hydreigon-mega-absol-ex-b1",
@@ -16,8 +16,8 @@
     "giratina-ex-a2b-darkrai-ex-a2",
     "suicune-ex-a4a-baxcalibur-b2a",
     "mega-altaria-ex-b1-greninja-a1",
-    "mega-altaria-ex-indeedee-ex-b1",
     "mega-charizard-y-ex-b1a-entei-ex-a4a",
+    "mega-altaria-ex-indeedee-ex-b1",
     "greninja-a1-mega-absol-ex-b1",
     "mega-lucario-ex-b3-lucario-a2",
     "mega-altaria-ex-b1-espeon-b3a"
