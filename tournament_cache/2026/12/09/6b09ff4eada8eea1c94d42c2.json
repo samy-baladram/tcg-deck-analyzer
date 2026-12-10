@@ -1,0 +1,81 @@
+{
+  "tournament_id": "6b09ff4eada8eea1c94d42c2",
+  "name": "\ud83c\udde7\ud83c\uddf7 Hit Sparrow #23 | TCG Pocket",
+  "timestamp": 1796853600000,
+  "format": "Standard",
+  "player_count": 12,
+  "players": [
+    {
+      "placement": 1,
+      "player_name": "Francisco Bento",
+      "record": "4 - 0 - 1",
+      "archetype": "vespiquen-ex-b4-shuckle-ex-a4"
+    },
+    {
+      "placement": 2,
+      "player_name": "\ud835\uddde\ud835\uddda\ud835\uddd5 | Lucas Cantelli",
+      "record": "3 - 2 - 0",
+      "archetype": "hoopa-ex-b4-mega-absol-ex-b1"
+    },
+    {
+      "placement": 3,
+      "player_name": "\ud835\udddc\ud835\udde0\ud835\udde2 | Theodoro Melo",
+      "record": "3 - 1 - 0",
+      "archetype": "mega-lucario-ex-b3-lucario-a2"
+    },
+    {
+      "placement": 4,
+      "player_name": "H\u00e9lio Assun\u00e7\u00e3o",
+      "record": "2 - 1 - 1",
+      "archetype": "dedenne-ex-b3b-indeedee-ex-b1"
+    },
+    {
+      "placement": 5,
+      "player_name": "Paulo Botelho",
+      "record": "2 - 1 - 0",
+      "archetype": "dedenne-ex-b3b-indeedee-ex-b1"
+    },
+    {
+      "placement": 6,
+      "player_name": "\ud835\uddd5\ud835\udde7\ud835\uddda | Leonan Ferreira",
+      "record": "2 - 1 - 0",
+      "archetype": "vespiquen-ex-b4-shuckle-ex-a4"
+    },
+    {
+      "placement": 7,
+      "player_name": "Rodrigo Gomes",
+      "record": "1 - 2 - 0",
+      "archetype": "greninja-ex-b1-mega-greninja-ex-c1"
+    },
+    {
+      "placement": 8,
+      "player_name": "\ud835\udde6\ud835\uddd7\ud835\uddd8 | Eleven Gomes",
+      "record": "1 - 2 - 0",
+      "archetype": "entei-ex-a4a-charizard-c1"
+    },
+    {
+      "placement": 9,
+      "player_name": "Bruno Mcdonald",
+      "record": "1 - 2 - 0",
+      "archetype": "dedenne-ex-b3b-indeedee-ex-b1"
+    },
+    {
+      "placement": 10,
+      "player_name": "Marcos Moreno",
+      "record": "0 - 3 - 0",
+      "archetype": "blastoise-c1-suicune-ex-a4a"
+    },
+    {
+      "placement": 11,
+      "player_name": "\ud835\udde6\ud835\uddd7\ud835\uddd8 | Cayo Lucas",
+      "record": "0 - 2 - 0drop",
+      "archetype": "dedenne-ex-b3b-indeedee-ex-b1"
+    },
+    {
+      "placement": 12,
+      "player_name": "Thiago Augusto",
+      "record": "0 - 2 - 0drop",
+      "archetype": "magnezone-ex-b3-magnezone-b1a"
+    }
+  ]
+}
