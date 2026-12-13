@@ -1,0 +1,111 @@
+{
+  "tournament_id": "6b1568507af758ea4ced1a84",
+  "name": "OTS Pokemon TCG Pocket Arena #4",
+  "timestamp": 1797116400000,
+  "format": "Standard",
+  "player_count": 17,
+  "players": [
+    {
+      "placement": 1,
+      "player_name": "Tobias_Oak",
+      "record": "6 - 1 - 0",
+      "archetype": "dedenne-ex-b3b-pachirisu-ex-a2"
+    },
+    {
+      "placement": 2,
+      "player_name": "kaf12",
+      "record": "5 - 2 - 0",
+      "archetype": "ursaluna-b3b"
+    },
+    {
+      "placement": 3,
+      "player_name": "Pokeparks",
+      "record": "6 - 1 - 0",
+      "archetype": "mega-altaria-ex-b1-espeon-b3a"
+    },
+    {
+      "placement": 4,
+      "player_name": "SleeperHold",
+      "record": "4 - 3 - 0",
+      "archetype": "mega-charizard-y-ex-b1a-entei-ex-a4a"
+    },
+    {
+      "placement": 5,
+      "player_name": "jetskiforless",
+      "record": "2 - 2 - 1",
+      "archetype": "greninja-a1-mega-sableye-ex-b3b"
+    },
+    {
+      "placement": 6,
+      "player_name": "BigSlowpokeFan",
+      "record": "2 - 2 - 0",
+      "archetype": "iron-valiant-iron-leaves-b3a"
+    },
+    {
+      "placement": 7,
+      "player_name": "Charizard7777",
+      "record": "2 - 2 - 0",
+      "archetype": "dedenne-ex-b3b-indeedee-ex-b1"
+    },
+    {
+      "placement": 8,
+      "player_name": "PKMN_Sensei",
+      "record": "2 - 2 - 0drop",
+      "archetype": "alolan-ninetales-ex-b2-mega-greninja-ex-c1"
+    },
+    {
+      "placement": 9,
+      "player_name": "Pernahf",
+      "record": "2 - 2 - 0",
+      "archetype": "mega-charizard-y-ex-b1a-entei-ex-a4a"
+    },
+    {
+      "placement": 10,
+      "player_name": "AL_DittO",
+      "record": "2 - 2 - 0",
+      "archetype": "mega-lucario-ex-b3-lucario-a2"
+    },
+    {
+      "placement": 11,
+      "player_name": "kerry9999",
+      "record": "2 - 2 - 0",
+      "archetype": "giratina-ex-c1-dragonair-b4"
+    },
+    {
+      "placement": 12,
+      "player_name": "vMuss",
+      "record": "1 - 2 - 1",
+      "archetype": "mega-mewtwo-x-ex-c1-greninja-a1"
+    },
+    {
+      "placement": 13,
+      "player_name": "Nielk123",
+      "record": "1 - 3 - 0",
+      "archetype": "mega-charizard-y-ex-b1a-entei-ex-a4a"
+    },
+    {
+      "placement": 14,
+      "player_name": "PattyD",
+      "record": "1 - 2 - 0drop",
+      "archetype": "mega-mewtwo-x-ex-c1-mega-diancie-ex-b3b"
+    },
+    {
+      "placement": 15,
+      "player_name": "Speedy_Paws",
+      "record": "1 - 3 - 0",
+      "archetype": "mega-metagross-ex-b4-orthworm-b2a"
+    },
+    {
+      "placement": 16,
+      "player_name": "ViteVite",
+      "record": "1 - 3 - 0",
+      "archetype": "mega-altaria-ex-indeedee-ex-b1"
+    },
+    {
+      "placement": 17,
+      "player_name": "Zeek103",
+      "record": "0 - 4 - 0",
+      "archetype": "mega-sharpedo-ex-b4-chien-pao-ex-b2a"
+    }
+  ]
+}
