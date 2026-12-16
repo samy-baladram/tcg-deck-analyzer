@@ -1,6 +1,12 @@
 {
-  "last_updated": "2026-12-16T15:05:24.283702",
+  "last_updated": "2026-12-16T22:53:56.910431",
   "sets": [
+    {
+      "set_name": "Legend of the Silver Ocean",
+      "set_code": "C2",
+      "release_date": "2026-12-16",
+      "card_count": 132
+    },
     {
       "set_name": "Dual Fusion",
       "set_code": "C1",

@@ -1,0 +1,555 @@
+{
+  "tournament_id": "6b220f85d3a8bbad6366aed7",
+  "name": "The Dark League | Pop Up Tournament | $5",
+  "timestamp": 1797436800000,
+  "format": "Standard",
+  "player_count": 91,
+  "players": [
+    {
+      "placement": 1,
+      "player_name": "Luna Grace",
+      "record": "9 - 2 - 1",
+      "archetype": null
+    },
+    {
+      "placement": 2,
+      "player_name": "PGX | ADI",
+      "record": "9 - 2 - 1",
+      "archetype": null
+    },
+    {
+      "placement": 3,
+      "player_name": "Chocolate",
+      "record": "8 - 1 - 2",
+      "archetype": null
+    },
+    {
+      "placement": 4,
+      "player_name": "whiteRabbit",
+      "record": "7 - 3 - 1",
+      "archetype": null
+    },
+    {
+      "placement": 5,
+      "player_name": "Toromike",
+      "record": "7 - 1 - 2",
+      "archetype": null
+    },
+    {
+      "placement": 6,
+      "player_name": "\ud835\uddd6\ud835\uddd4\ud835\udde2\ud835\udde6 | Centaurus",
+      "record": "7 - 2 - 1",
+      "archetype": null
+    },
+    {
+      "placement": 7,
+      "player_name": "\u00d8M# | DariusPopek",
+      "record": "6 - 3 - 1",
+      "archetype": null
+    },
+    {
+      "placement": 8,
+      "player_name": "Coffplays",
+      "record": "6 - 3 - 1",
+      "archetype": null
+    },
+    {
+      "placement": 9,
+      "player_name": "Adam4Ana",
+      "record": "6 - 2 - 1",
+      "archetype": null
+    },
+    {
+      "placement": 10,
+      "player_name": "FrogEX | Njord",
+      "record": "6 - 2 - 1",
+      "archetype": null
+    },
+    {
+      "placement": 11,
+      "player_name": "Douka",
+      "record": "6 - 2 - 1",
+      "archetype": null
+    },
+    {
+      "placement": 12,
+      "player_name": "\ud835\udde0\ud835\udde2\ud835\udde1\ud835\udde2 . Pauk",
+      "record": "5 - 2 - 2",
+      "archetype": null
+    },
+    {
+      "placement": 13,
+      "player_name": "KABESU",
+      "record": "5 - 3 - 1",
+      "archetype": null
+    },
+    {
+      "placement": 14,
+      "player_name": "Pette9550",
+      "record": "5 - 3 - 1",
+      "archetype": null
+    },
+    {
+      "placement": 15,
+      "player_name": "PGX | Jm96",
+      "record": "5 - 3 - 1",
+      "archetype": null
+    },
+    {
+      "placement": 16,
+      "player_name": "IamCOMPLEX",
+      "record": "5 - 3 - 1",
+      "archetype": null
+    },
+    {
+      "placement": 17,
+      "player_name": "\ud835\udc08\ud835\udc0c\ud835\udc0e Jo\u00e3o",
+      "record": "4 - 1 - 3",
+      "archetype": null
+    },
+    {
+      "placement": 18,
+      "player_name": "sleepy512pete",
+      "record": "4 - 2 - 2",
+      "archetype": null
+    },
+    {
+      "placement": 19,
+      "player_name": "PGX | Nandosgude",
+      "record": "4 - 3 - 1",
+      "archetype": null
+    },
+    {
+      "placement": 20,
+      "player_name": "DoShiHaNazzZZ",
+      "record": "4 - 3 - 1",
+      "archetype": null
+    },
+    {
+      "placement": 21,
+      "player_name": "\ud835\udde0\ud835\uddee\ud835\uddf4\ud835\uddfa\ud835\uddee Preluxe",
+      "record": "4 - 3 - 1",
+      "archetype": null
+    },
+    {
+      "placement": 22,
+      "player_name": "Troopscoop",
+      "record": "4 - 3 - 1",
+      "archetype": null
+    },
+    {
+      "placement": 23,
+      "player_name": "\ud835\uddd5\ud835\udde2\ud835\uddd4\ud835\udde7| Satoru Gojo",
+      "record": "4 - 3 - 1",
+      "archetype": null
+    },
+    {
+      "placement": 24,
+      "player_name": "AmorimPedro",
+      "record": "4 - 3 - 1",
+      "archetype": null
+    },
+    {
+      "placement": 25,
+      "player_name": "\ud835\udde0\ud835\uddee\ud835\uddf4\ud835\uddfa\ud835\uddee StorM",
+      "record": "4 - 3 - 1",
+      "archetype": null
+    },
+    {
+      "placement": 26,
+      "player_name": "blooo",
+      "record": "4 - 3 - 1",
+      "archetype": null
+    },
+    {
+      "placement": 27,
+      "player_name": "\ud835\udde0\ud835\udde2\ud835\udde1\ud835\udde2 . Fucuro",
+      "record": "4 - 3 - 0",
+      "archetype": null
+    },
+    {
+      "placement": 28,
+      "player_name": "iluchien",
+      "record": "3 - 4 - 0",
+      "archetype": null
+    },
+    {
+      "placement": 29,
+      "player_name": "Krubi97",
+      "record": "3 - 4 - 0",
+      "archetype": null
+    },
+    {
+      "placement": 30,
+      "player_name": "\u00d8M# | Xastur",
+      "record": "2 - 5 - 0",
+      "archetype": null
+    },
+    {
+      "placement": 31,
+      "player_name": "hextor",
+      "record": "1 - 6 - 0",
+      "archetype": null
+    },
+    {
+      "placement": 32,
+      "player_name": "stardast",
+      "record": "1 - 6 - 0",
+      "archetype": null
+    },
+    {
+      "placement": 33,
+      "player_name": "hitam",
+      "record": "1 - 6 - 0",
+      "archetype": null
+    },
+    {
+      "placement": 34,
+      "player_name": "fontodasosa",
+      "record": "1 - 6 - 0",
+      "archetype": null
+    },
+    {
+      "placement": 35,
+      "player_name": "FrogZilla",
+      "record": "1 - 6 - 0",
+      "archetype": null
+    },
+    {
+      "placement": 36,
+      "player_name": "Ka1z0",
+      "record": "1 - 6 - 0",
+      "archetype": null
+    },
+    {
+      "placement": 37,
+      "player_name": "Oddy",
+      "record": "1 - 6 - 0",
+      "archetype": null
+    },
+    {
+      "placement": 38,
+      "player_name": "Prfseur_chiene",
+      "record": "0 - 7 - 0",
+      "archetype": null
+    },
+    {
+      "placement": 39,
+      "player_name": "Maldad32",
+      "record": "0 - 7 - 0",
+      "archetype": null
+    },
+    {
+      "placement": 40,
+      "player_name": "Fury64140",
+      "record": "0 - 7 - 0",
+      "archetype": null
+    },
+    {
+      "placement": 41,
+      "player_name": "Dynamax \ud835\udde0\ud835\uddf2\ud835\uddf4\ud835\uddee Alana \ud835\uddd8\ud835\uddeb Terastallization Z move",
+      "record": "0 - 7 - 0",
+      "archetype": null
+    },
+    {
+      "placement": 42,
+      "player_name": "\u00d8M# | Russ",
+      "record": "0 - 7 - 0",
+      "archetype": null
+    },
+    {
+      "placement": 43,
+      "player_name": "\ud835\udc04\ud835\udc25\ud835\udc22\ud835\udc2d\ud835\udc1e\ud835\udfd2 CleMarley_07",
+      "record": "0 - 7 - 0",
+      "archetype": null
+    },
+    {
+      "placement": 44,
+      "player_name": "Justicemana",
+      "record": "0 - 7 - 0",
+      "archetype": null
+    },
+    {
+      "placement": 45,
+      "player_name": "Super_Peace",
+      "record": "0 - 7 - 0",
+      "archetype": null
+    },
+    {
+      "placement": 46,
+      "player_name": "AA H",
+      "record": "0 - 7 - 0",
+      "archetype": null
+    },
+    {
+      "placement": 47,
+      "player_name": "Zerkey07",
+      "record": "0 - 7 - 0",
+      "archetype": null
+    },
+    {
+      "placement": 48,
+      "player_name": "frostyicelad",
+      "record": "0 - 7 - 0",
+      "archetype": null
+    },
+    {
+      "placement": 49,
+      "player_name": "Digimonstre",
+      "record": "0 - 7 - 0",
+      "archetype": null
+    },
+    {
+      "placement": 50,
+      "player_name": "IMO | DrBrandao I",
+      "record": "0 - 7 - 0",
+      "archetype": null
+    },
+    {
+      "placement": 51,
+      "player_name": "HikikomoriFB",
+      "record": "0 - 7 - 0",
+      "archetype": null
+    },
+    {
+      "placement": 52,
+      "player_name": "\ud835\udde0\ud835\uddf2\ud835\uddf4\ud835\uddee PENYESALAN \ud835\uddd8\ud835\uddeb",
+      "record": "0 - 7 - 0",
+      "archetype": null
+    },
+    {
+      "placement": 53,
+      "player_name": "PattyD",
+      "record": "1 - 2 - 0drop",
+      "archetype": null
+    },
+    {
+      "placement": 54,
+      "player_name": "Godi",
+      "record": "0 - 2 - 0drop",
+      "archetype": null
+    },
+    {
+      "placement": 55,
+      "player_name": "PGX | Likowo",
+      "record": "2 - 3 - 0drop",
+      "archetype": null
+    },
+    {
+      "placement": 56,
+      "player_name": "Jervis382000",
+      "record": "1 - 3 - 0drop",
+      "archetype": null
+    },
+    {
+      "placement": 57,
+      "player_name": "Simply Razbersky",
+      "record": "0 - 5 - 0drop",
+      "archetype": null
+    },
+    {
+      "placement": 58,
+      "player_name": "sissiiiiiii",
+      "record": "1 - 3 - 0drop",
+      "archetype": null
+    },
+    {
+      "placement": 59,
+      "player_name": "\ud835\udc7a\ud835\udc74\ud835\udc7b | Supreme",
+      "record": "2 - 3 - 0drop",
+      "archetype": null
+    },
+    {
+      "placement": 60,
+      "player_name": "Chronos",
+      "record": "3 - 2 - 0drop",
+      "archetype": null
+    },
+    {
+      "placement": 61,
+      "player_name": "\ud835\udde0\ud835\udde2\ud835\udde1\ud835\udde2 . Ibrakadabra",
+      "record": "3 - 3 - 0drop",
+      "archetype": null
+    },
+    {
+      "placement": 62,
+      "player_name": "TABABAGANI TABABAGANI",
+      "record": "2 - 3 - 1drop",
+      "archetype": null
+    },
+    {
+      "placement": 63,
+      "player_name": "TDL| EllieDark",
+      "record": "3 - 3 - 1drop",
+      "archetype": null
+    },
+    {
+      "placement": 64,
+      "player_name": "BigManBlastoise69",
+      "record": "2 - 3 - 0drop",
+      "archetype": null
+    },
+    {
+      "placement": 65,
+      "player_name": "\ud835\udde0\ud835\uddee\ud835\uddf4\ud835\uddfa\ud835\uddee R",
+      "record": "0 - 2 - 0drop",
+      "archetype": null
+    },
+    {
+      "placement": 66,
+      "player_name": "\ud835\udde0\ud835\udde2\ud835\udde1\u2b50\ufe0f | Suede",
+      "record": "2 - 3 - 0drop",
+      "archetype": null
+    },
+    {
+      "placement": 67,
+      "player_name": "AluchiTCG",
+      "record": "3 - 3 - 0drop",
+      "archetype": null
+    },
+    {
+      "placement": 68,
+      "player_name": "Two_biib",
+      "record": "0 - 4 - 0drop",
+      "archetype": null
+    },
+    {
+      "placement": 69,
+      "player_name": "legendoery",
+      "record": "0 - 1 - 0drop",
+      "archetype": null
+    },
+    {
+      "placement": 70,
+      "player_name": "\ud835\udc7a\ud835\udc74\ud835\udc7b | Xari",
+      "record": "1 - 3 - 0drop",
+      "archetype": null
+    },
+    {
+      "placement": 71,
+      "player_name": "DashMD",
+      "record": "3 - 4 - 0drop",
+      "archetype": null
+    },
+    {
+      "placement": 72,
+      "player_name": "haito",
+      "record": "3 - 3 - 0drop",
+      "archetype": null
+    },
+    {
+      "placement": 73,
+      "player_name": "sc30302974",
+      "record": "2 - 3 - 0drop",
+      "archetype": null
+    },
+    {
+      "placement": 74,
+      "player_name": "weii0505",
+      "record": "0 - 1 - 0drop",
+      "archetype": null
+    },
+    {
+      "placement": 75,
+      "player_name": "\ud835\uddd5\ud835\udde2\ud835\uddd4\ud835\udde7| gengR",
+      "record": "2 - 4 - 0drop",
+      "archetype": null
+    },
+    {
+      "placement": 76,
+      "player_name": "??? | Crackportero",
+      "record": "2 - 2 - 0drop",
+      "archetype": null
+    },
+    {
+      "placement": 77,
+      "player_name": "TheTribalChiefRoman",
+      "record": "0 - 1 - 0drop",
+      "archetype": null
+    },
+    {
+      "placement": 78,
+      "player_name": "eLMarcoO",
+      "record": "1 - 3 - 0drop",
+      "archetype": null
+    },
+    {
+      "placement": 79,
+      "player_name": "cassioren_poke",
+      "record": "3 - 3 - 0drop",
+      "archetype": null
+    },
+    {
+      "placement": 80,
+      "player_name": "suukuu",
+      "record": "3 - 3 - 0drop",
+      "archetype": null
+    },
+    {
+      "placement": 81,
+      "player_name": "Steadydevotee",
+      "record": "2 - 2 - 0drop",
+      "archetype": null
+    },
+    {
+      "placement": 82,
+      "player_name": "fan_sylve",
+      "record": "0 - 1 - 0drop",
+      "archetype": null
+    },
+    {
+      "placement": 83,
+      "player_name": "LuckyEX888",
+      "record": "2 - 3 - 0drop",
+      "archetype": null
+    },
+    {
+      "placement": 84,
+      "player_name": "Vegegras",
+      "record": "3 - 3 - 0drop",
+      "archetype": null
+    },
+    {
+      "placement": 85,
+      "player_name": "tommyhp",
+      "record": "0 - 2 - 0drop",
+      "archetype": null
+    },
+    {
+      "placement": 86,
+      "player_name": "FrogEX | MomoNagi",
+      "record": "3 - 3 - 0drop",
+      "archetype": null
+    },
+    {
+      "placement": 87,
+      "player_name": "\u00d8M# | Haki",
+      "record": "2 - 2 - 0drop",
+      "archetype": null
+    },
+    {
+      "placement": 88,
+      "player_name": "KareboVIPpass",
+      "record": "0 - 1 - 0drop",
+      "archetype": null
+    },
+    {
+      "placement": 89,
+      "player_name": "srafaelitocs",
+      "record": "1 - 3 - 0drop",
+      "archetype": null
+    },
+    {
+      "placement": 90,
+      "player_name": "Void",
+      "record": "2 - 3 - 0drop",
+      "archetype": null
+    },
+    {
+      "placement": 91,
+      "player_name": "JA WAAAAAAAAAAAAAAAAAAAAAA",
+      "record": "1 - 3 - 0drop",
+      "archetype": null
+    }
+  ]
+}
