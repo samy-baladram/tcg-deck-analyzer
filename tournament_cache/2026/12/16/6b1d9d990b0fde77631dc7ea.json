@@ -1,0 +1,111 @@
+{
+  "tournament_id": "6b1d9d990b0fde77631dc7ea",
+  "name": "\ud83c\udde7\ud83c\uddf7 Hit Sparrow #24 | TCG Pocket",
+  "timestamp": 1797458400000,
+  "format": "Standard",
+  "player_count": 17,
+  "players": [
+    {
+      "placement": 1,
+      "player_name": "Lucas Costa",
+      "record": "5 - 0 - 1",
+      "archetype": "suicune-ex-a4a-blastoise-c1"
+    },
+    {
+      "placement": 2,
+      "player_name": "Guilherme Santos",
+      "record": "4 - 1 - 1",
+      "archetype": "pikachu-ex-c1-dedenne-ex-b3b"
+    },
+    {
+      "placement": 3,
+      "player_name": "\ud835\uddde\ud835\uddda\ud835\uddd5 | Lucas Cantelli",
+      "record": "3 - 1 - 1",
+      "archetype": "mega-altaria-ex-b1-espeon-b3a"
+    },
+    {
+      "placement": 4,
+      "player_name": "\ud835\udddc\ud835\udde0\ud835\udde2 | Henrique Vieira",
+      "record": "3 - 2 - 0",
+      "archetype": "vespiquen-ex-b4-shuckle-ex-a4"
+    },
+    {
+      "placement": 5,
+      "player_name": "\ud835\udddc\ud835\udde0\ud835\udde2 | Jo\u00e3o Motta",
+      "record": "2 - 1 - 1",
+      "archetype": "entei-ex-a4a-charizard-c1"
+    },
+    {
+      "placement": 6,
+      "player_name": "Bruno Mcdonald",
+      "record": "2 - 2 - 0",
+      "archetype": "vespiquen-ex-b4-shuckle-ex-a4"
+    },
+    {
+      "placement": 7,
+      "player_name": "Pedro Amorim",
+      "record": "2 - 2 - 0",
+      "archetype": "mega-altaria-ex-b1-greninja-a1"
+    },
+    {
+      "placement": 8,
+      "player_name": "\ud835\uddd6\ud835\uddd4\ud835\udde2\ud835\udde6 | Carlos Eduardo",
+      "record": "2 - 2 - 0",
+      "archetype": "mega-starmie-ex-piplup-ex-c2"
+    },
+    {
+      "placement": 9,
+      "player_name": "Alexandre Galdino",
+      "record": "2 - 1 - 0",
+      "archetype": "pikachu-ex-pawmot-c1"
+    },
+    {
+      "placement": 10,
+      "player_name": "\ud835\udde6\ud835\uddd7\ud835\uddd8 | Gustavo Pereira",
+      "record": "1 - 2 - 0",
+      "archetype": "team-rockets-raticate-ex-b4a-galarian-perrserker-ex-c2"
+    },
+    {
+      "placement": 11,
+      "player_name": "\ud835\udde6\ud835\udde6 | Eleven Gomes",
+      "record": "1 - 2 - 0",
+      "archetype": "mega-greninja-ex-c1-suicune-ex-a4a"
+    },
+    {
+      "placement": 12,
+      "player_name": "Jo\u00e3o Duarte",
+      "record": "1 - 2 - 0",
+      "archetype": "umbreon-c1-hydreigon-b1"
+    },
+    {
+      "placement": 13,
+      "player_name": "\ud835\udddc\ud835\udde1\ud835\udde6\ud835\udde6 | Alexandre Carmo",
+      "record": "1 - 2 - 0",
+      "archetype": "mega-starmie-ex-piplup-ex-c2"
+    },
+    {
+      "placement": 14,
+      "player_name": "Marcos Moreno",
+      "record": "1 - 2 - 0",
+      "archetype": "zoroark-ex-b3-mega-sableye-ex-b3b"
+    },
+    {
+      "placement": 15,
+      "player_name": "Thiago Augusto",
+      "record": "0 - 3 - 0",
+      "archetype": "magnezone-ex-b3-magnezone-b1a"
+    },
+    {
+      "placement": 16,
+      "player_name": "Bruno Zampaulo",
+      "record": "0 - 2 - 0drop",
+      "archetype": "dedenne-ex-b3b-indeedee-ex-b1"
+    },
+    {
+      "placement": 17,
+      "player_name": "Victor Marinho",
+      "record": "1 - 2 - 0drop",
+      "archetype": "magnezone-ex-b3-magnezone-b1a"
+    }
+  ]
+}
