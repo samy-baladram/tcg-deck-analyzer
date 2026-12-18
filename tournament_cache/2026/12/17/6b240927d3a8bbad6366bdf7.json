@@ -1,0 +1,603 @@
+{
+  "tournament_id": "6b240927d3a8bbad6366bdf7",
+  "name": "Underground Pocket Pop Up | $20",
+  "timestamp": 1797539400000,
+  "format": "Standard",
+  "player_count": 99,
+  "players": [
+    {
+      "placement": 1,
+      "player_name": "\ud835\udc7a\ud835\udc74\ud835\udc7b | Porygon3",
+      "record": "10 - 2 - 0",
+      "archetype": "hydreigon-mega-absol-ex-b1"
+    },
+    {
+      "placement": 2,
+      "player_name": "Eleven Gomes",
+      "record": "10 - 2 - 0",
+      "archetype": "pikachu-ex-pawmot-c1"
+    },
+    {
+      "placement": 3,
+      "player_name": "\ud835\ude44\ud835\ude48\ud835\ude4b | Nexus",
+      "record": "8 - 2 - 1",
+      "archetype": "miraidon-ex-b3a-magnezone-b1a"
+    },
+    {
+      "placement": 4,
+      "player_name": "FrogEX | Njord",
+      "record": "8 - 3 - 0",
+      "archetype": "miraidon-ex-b3a-magnezone-b1a"
+    },
+    {
+      "placement": 5,
+      "player_name": "\ud835\udde0\ud835\uddf2\ud835\uddf4\ud835\uddee Anya \ud835\uddd8\ud835\uddeb",
+      "record": "7 - 2 - 1",
+      "archetype": "mega-altaria-ex-b1-espeon-b3a"
+    },
+    {
+      "placement": 6,
+      "player_name": "srafaelitocs",
+      "record": "7 - 2 - 1",
+      "archetype": "mega-charizard-y-ex-b1a-entei-ex-a4a"
+    },
+    {
+      "placement": 7,
+      "player_name": "Two_biib",
+      "record": "7 - 3 - 0",
+      "archetype": "umbreon-c1-hydreigon-b1"
+    },
+    {
+      "placement": 8,
+      "player_name": "AX| Gosulek",
+      "record": "7 - 3 - 0",
+      "archetype": "hydreigon-mega-absol-ex-b1"
+    },
+    {
+      "placement": 9,
+      "player_name": "\ud835\udc7a\ud835\udc74\ud835\udc7b | Xari",
+      "record": "7 - 1 - 1",
+      "archetype": "mega-delphox-ex-c2-greninja-a1"
+    },
+    {
+      "placement": 10,
+      "player_name": "Eku",
+      "record": "7 - 2 - 0",
+      "archetype": "umbreon-c1-mega-sableye-ex-b3b"
+    },
+    {
+      "placement": 11,
+      "player_name": "PGX | ADI",
+      "record": "7 - 2 - 0",
+      "archetype": "miraidon-ex-b3a-magnezone-b1a"
+    },
+    {
+      "placement": 12,
+      "player_name": "Yatagarasu Lock",
+      "record": "6 - 1 - 2",
+      "archetype": "mega-altaria-ex-b1-polteageist-c2"
+    },
+    {
+      "placement": 13,
+      "player_name": "\ud835\ude44\ud835\ude48\ud835\ude4b | Garoth",
+      "record": "6 - 3 - 0",
+      "archetype": "vespiquen-ex-b4-shuckle-ex-a4"
+    },
+    {
+      "placement": 14,
+      "player_name": "JLNG",
+      "record": "6 - 3 - 0",
+      "archetype": "miraidon-ex-b3a-magnezone-b1a"
+    },
+    {
+      "placement": 15,
+      "player_name": "Flaneurx",
+      "record": "6 - 3 - 0",
+      "archetype": "suicune-ex-a4a-lugia-ex-c2"
+    },
+    {
+      "placement": 16,
+      "player_name": "PGX | EvanD",
+      "record": "6 - 3 - 0",
+      "archetype": "mega-charizard-y-ex-b1a-entei-ex-a4a"
+    },
+    {
+      "placement": 17,
+      "player_name": "PGX | Sinorci",
+      "record": "5 - 3 - 0",
+      "archetype": "miraidon-ex-b3a-magnezone-b1a"
+    },
+    {
+      "placement": 18,
+      "player_name": "Alta",
+      "record": "5 - 3 - 0",
+      "archetype": "mega-lucario-ex-b3-lucario-a2"
+    },
+    {
+      "placement": 19,
+      "player_name": "PGX| El Atomico",
+      "record": "5 - 3 - 0",
+      "archetype": "suicune-ex-a4a-blastoise-c1"
+    },
+    {
+      "placement": 20,
+      "player_name": "\ud835\udde0\ud835\uddee\ud835\uddf4\ud835\uddfa\ud835\uddee StorM",
+      "record": "5 - 3 - 0",
+      "archetype": "lugia-ex-piplup-ex-c2"
+    },
+    {
+      "placement": 21,
+      "player_name": "LeviathanKO",
+      "record": "5 - 3 - 0",
+      "archetype": "suicune-ex-a4a-blastoise-c1"
+    },
+    {
+      "placement": 22,
+      "player_name": "\ud835\udc7a\ud835\udc74\ud835\udc7b | Supreme",
+      "record": "4 - 3 - 0",
+      "archetype": "suicune-ex-a4a-blastoise-c1"
+    },
+    {
+      "placement": 23,
+      "player_name": "iplaypokemans",
+      "record": "4 - 3 - 0",
+      "archetype": "lugia-ex-piplup-ex-c2"
+    },
+    {
+      "placement": 24,
+      "player_name": "\ud835\ude48\ud835\ude5a\ud835\ude5c\ud835\ude56 \ud835\udd70\ud835\udd8e\ud835\udd93\ud835\udd98\ud835\udd99\ud835\udd9a\ud835\udd93 \ud835\ude40\ud835\ude53",
+      "record": "4 - 3 - 0",
+      "archetype": "mega-delphox-ex-c2-greninja-a1"
+    },
+    {
+      "placement": 25,
+      "player_name": "hextor",
+      "record": "4 - 3 - 0",
+      "archetype": "charizard-ex-a1-entei-ex-a4a"
+    },
+    {
+      "placement": 26,
+      "player_name": "CloudyPanda",
+      "record": "4 - 3 - 0",
+      "archetype": "mega-gallade-ex-b4-gallade-b3"
+    },
+    {
+      "placement": 27,
+      "player_name": "Noask",
+      "record": "4 - 3 - 0",
+      "archetype": "mega-sableye-ex-b3b-togekiss-c2"
+    },
+    {
+      "placement": 28,
+      "player_name": "JA W",
+      "record": "4 - 3 - 0",
+      "archetype": "mega-altaria-ex-b1-espeon-b3a"
+    },
+    {
+      "placement": 29,
+      "player_name": "Jk_Frost",
+      "record": "4 - 3 - 0",
+      "archetype": "suicune-ex-a4a-blastoise-c1"
+    },
+    {
+      "placement": 30,
+      "player_name": "\ud835\udde0\ud835\uddf2\ud835\uddf4\ud835\uddee Hasan \ud835\uddd8\ud835\uddeb",
+      "record": "4 - 3 - 0",
+      "archetype": "magnezone-ex-b3-magnezone-b1a"
+    },
+    {
+      "placement": 31,
+      "player_name": "Glare",
+      "record": "4 - 3 - 0drop",
+      "archetype": "magnezone-b1a-miraidon-ex-b3a"
+    },
+    {
+      "placement": 32,
+      "player_name": "Lelouch_Near",
+      "record": "4 - 3 - 0",
+      "archetype": "mega-altaria-ex-b1-espeon-b3a"
+    },
+    {
+      "placement": 33,
+      "player_name": "\ud835\udde0\ud835\uddf2\ud835\uddf4\ud835\uddee Haryanto \ud835\uddd8\ud835\uddeb",
+      "record": "4 - 3 - 0",
+      "archetype": "magnezone-b1a-miraidon-ex-b3a"
+    },
+    {
+      "placement": 34,
+      "player_name": "diegolq",
+      "record": "4 - 3 - 0",
+      "archetype": "mega-altaria-ex-b1-polteageist-c2"
+    },
+    {
+      "placement": 35,
+      "player_name": "Berlusconismurf",
+      "record": "3 - 4 - 0",
+      "archetype": "miraidon-ex-b3a-magnezone-b1a"
+    },
+    {
+      "placement": 36,
+      "player_name": "BigSlowpokeFan",
+      "record": "3 - 3 - 0drop",
+      "archetype": "piplup-ex-c2-chien-pao-ex-b2a"
+    },
+    {
+      "placement": 37,
+      "player_name": "JMG_76",
+      "record": "3 - 3 - 0drop",
+      "archetype": "dedenne-ex-b3b-indeedee-ex-b1"
+    },
+    {
+      "placement": 38,
+      "player_name": "Arcticmonkeys",
+      "record": "3 - 2 - 0drop",
+      "archetype": "vespiquen-ex-b4-shuckle-ex-a4"
+    },
+    {
+      "placement": 39,
+      "player_name": "Breaking2mirror",
+      "record": "3 - 4 - 0",
+      "archetype": "piplup-ex-c2-mega-blastoise-ex-b1a"
+    },
+    {
+      "placement": 40,
+      "player_name": "??? | Crackportero",
+      "record": "3 - 3 - 0drop",
+      "archetype": "mega-altaria-ex-b1-espeon-b3a"
+    },
+    {
+      "placement": 41,
+      "player_name": "Luna Grace",
+      "record": "3 - 3 - 0drop",
+      "archetype": "dedenne-ex-b3b-indeedee-ex-b1"
+    },
+    {
+      "placement": 42,
+      "player_name": "haito",
+      "record": "3 - 3 - 0drop",
+      "archetype": "piplup-ex-togekiss-c2"
+    },
+    {
+      "placement": 43,
+      "player_name": "Sirig",
+      "record": "3 - 3 - 0drop",
+      "archetype": "entei-ex-a4a-charizard-c1"
+    },
+    {
+      "placement": 44,
+      "player_name": "Luffytaro_91",
+      "record": "3 - 4 - 0",
+      "archetype": "togekiss-c2-mega-sableye-ex-b3b"
+    },
+    {
+      "placement": 45,
+      "player_name": "Bernian",
+      "record": "3 - 3 - 0drop",
+      "archetype": "mega-charizard-y-ex-b1a-entei-ex-a4a"
+    },
+    {
+      "placement": 46,
+      "player_name": "Elsa",
+      "record": "3 - 3 - 0drop",
+      "archetype": "magnezone-b1a-miraidon-ex-b3a"
+    },
+    {
+      "placement": 47,
+      "player_name": "Milky123",
+      "record": "3 - 4 - 0",
+      "archetype": "indeedee-ex-b1-mega-metagross-ex-b4"
+    },
+    {
+      "placement": 48,
+      "player_name": "Dantever",
+      "record": "3 - 4 - 0",
+      "archetype": "mega-rayquaza-ex-dragonair-b4"
+    },
+    {
+      "placement": 49,
+      "player_name": "carlitos_5000_x",
+      "record": "3 - 3 - 0drop",
+      "archetype": "umbreon-c1-hydreigon-b1"
+    },
+    {
+      "placement": 50,
+      "player_name": "Speedy_Paws",
+      "record": "3 - 4 - 0",
+      "archetype": "pikachu-ex-c1-togekiss-c2"
+    },
+    {
+      "placement": 51,
+      "player_name": "BrockFarmer",
+      "record": "2 - 3 - 0drop",
+      "archetype": "togekiss-c2-mega-kangaskhan-ex-b2"
+    },
+    {
+      "placement": 52,
+      "player_name": "Sparadrap",
+      "record": "2 - 3 - 0drop",
+      "archetype": "mega-altaria-ex-b1-espeon-b3a"
+    },
+    {
+      "placement": 53,
+      "player_name": "CsMati",
+      "record": "2 - 3 - 0drop",
+      "archetype": "suicune-ex-a4a-blastoise-c1"
+    },
+    {
+      "placement": 54,
+      "player_name": "Nivek",
+      "record": "2 - 3 - 0drop",
+      "archetype": "vespiquen-ex-b4-shuckle-ex-a4"
+    },
+    {
+      "placement": 55,
+      "player_name": "Polecalmer10",
+      "record": "2 - 3 - 0drop",
+      "archetype": "mega-altaria-ex-b1-espeon-c1"
+    },
+    {
+      "placement": 56,
+      "player_name": "Nagetto_Zuki",
+      "record": "2 - 3 - 0drop",
+      "archetype": "mega-diancie-ex-carbink-b3b"
+    },
+    {
+      "placement": 57,
+      "player_name": "TABABAGANI TABABAGANI",
+      "record": "2 - 3 - 0drop",
+      "archetype": "hoopa-ex-b4-togekiss-c2"
+    },
+    {
+      "placement": 58,
+      "player_name": "waittilltmrw",
+      "record": "2 - 3 - 0drop",
+      "archetype": "dedenne-ex-b3b-indeedee-ex-b1"
+    },
+    {
+      "placement": 59,
+      "player_name": "\ud835\uddd5\ud835\udde2\ud835\uddd4\ud835\udde7| gengR",
+      "record": "2 - 3 - 0drop",
+      "archetype": "hydreigon-mega-absol-ex-b1"
+    },
+    {
+      "placement": 60,
+      "player_name": "Ktech3224",
+      "record": "2 - 3 - 0drop",
+      "archetype": "miraidon-ex-b3a-magnezone-b1a"
+    },
+    {
+      "placement": 61,
+      "player_name": "UNL | Kong",
+      "record": "2 - 5 - 0",
+      "archetype": "mega-delphox-ex-c2"
+    },
+    {
+      "placement": 62,
+      "player_name": "SKY_SkyWolf93",
+      "record": "2 - 3 - 0drop",
+      "archetype": "hydreigon-mega-absol-ex-b1"
+    },
+    {
+      "placement": 63,
+      "player_name": "ProskiFTW",
+      "record": "2 - 5 - 0",
+      "archetype": "suicune-ex-a4a-blastoise-c1"
+    },
+    {
+      "placement": 64,
+      "player_name": "ChIvO",
+      "record": "2 - 5 - 0",
+      "archetype": "melmetal-mega-skarmory-ex-c1"
+    },
+    {
+      "placement": 65,
+      "player_name": "\ud835\ude44\ud835\ude48\ud835\ude4b | Brendon .",
+      "record": "2 - 3 - 0drop",
+      "archetype": "miraidon-ex-b3a-magnezone-b1a"
+    },
+    {
+      "placement": 66,
+      "player_name": "\ud835\ude44\ud835\ude48\ud835\ude4b | Sbug",
+      "record": "2 - 3 - 0drop",
+      "archetype": "entei-ex-a4a-charizard-c1"
+    },
+    {
+      "placement": 67,
+      "player_name": "AA H",
+      "record": "1 - 2 - 0drop",
+      "archetype": "mega-diancie-ex-carbink-b3b"
+    },
+    {
+      "placement": 68,
+      "player_name": "Pette9550",
+      "record": "1 - 2 - 0drop",
+      "archetype": "lugia-ex-piplup-ex-c2"
+    },
+    {
+      "placement": 69,
+      "player_name": "JPhenomenal",
+      "record": "1 - 3 - 0drop",
+      "archetype": "mega-delphox-ex-c2-greninja-a1"
+    },
+    {
+      "placement": 70,
+      "player_name": "\u00d8M# | Haki",
+      "record": "1 - 2 - 0drop",
+      "archetype": "dragonair-b4-mega-latios-ex-p-b"
+    },
+    {
+      "placement": 71,
+      "player_name": "Notedh",
+      "record": "1 - 2 - 0drop",
+      "archetype": "lugia-ex-piplup-ex-c2"
+    },
+    {
+      "placement": 72,
+      "player_name": "Jmei00",
+      "record": "1 - 2 - 0drop",
+      "archetype": "dedenne-ex-b3b-indeedee-ex-b1"
+    },
+    {
+      "placement": 73,
+      "player_name": "\u00d8M# | Russ",
+      "record": "1 - 3 - 0drop",
+      "archetype": "blastoise-c1-lugia-ex-c2"
+    },
+    {
+      "placement": 74,
+      "player_name": "Fokker111",
+      "record": "1 - 3 - 0drop",
+      "archetype": "polteageist-c2-mimikyu-ex-b2"
+    },
+    {
+      "placement": 75,
+      "player_name": "seraru",
+      "record": "1 - 6 - 0",
+      "archetype": "piplup-ex-pidgeot-c2"
+    },
+    {
+      "placement": 76,
+      "player_name": "surdao123",
+      "record": "1 - 6 - 0",
+      "archetype": "lugia-ex-piplup-ex-c2"
+    },
+    {
+      "placement": 77,
+      "player_name": "mspinguino",
+      "record": "1 - 5 - 0drop",
+      "archetype": "mega-scizor-ex-revavroom-b2b"
+    },
+    {
+      "placement": 78,
+      "player_name": "\u00d8M# | Razber Von Doom",
+      "record": "1 - 3 - 0drop",
+      "archetype": "vespiquen-ex-b4-shuckle-ex-a4"
+    },
+    {
+      "placement": 79,
+      "player_name": "H3X",
+      "record": "1 - 6 - 0",
+      "archetype": "whiscash-c2-paldean-clodsire-c1"
+    },
+    {
+      "placement": 80,
+      "player_name": "Flipinton",
+      "record": "1 - 6 - 0",
+      "archetype": "lugia-ex-pidgeot-c2"
+    },
+    {
+      "placement": 81,
+      "player_name": "CactusJack",
+      "record": "1 - 3 - 0drop",
+      "archetype": "mega-rayquaza-ex-dragonair-b4"
+    },
+    {
+      "placement": 82,
+      "player_name": "elluquitas96",
+      "record": "1 - 3 - 0drop",
+      "archetype": "hoopa-ex-b4-mega-sableye-ex-b3b"
+    },
+    {
+      "placement": 83,
+      "player_name": "Nifaa",
+      "record": "1 - 3 - 0drop",
+      "archetype": "mega-altaria-ex-b1-espeon-b3a"
+    },
+    {
+      "placement": 84,
+      "player_name": "MarHaDi",
+      "record": "1 - 6 - 0",
+      "archetype": "mega-charizard-y-ex-b1a-entei-ex-a4a"
+    },
+    {
+      "placement": 85,
+      "player_name": "Kurniatriyoghaswara",
+      "record": "1 - 3 - 0drop",
+      "archetype": "heliolisk-b4-pikachu-ex-c1"
+    },
+    {
+      "placement": 86,
+      "player_name": "velu",
+      "record": "1 - 6 - 0",
+      "archetype": "magnezone-ex-b3-magnezone-b1a"
+    },
+    {
+      "placement": 87,
+      "player_name": "FlashFardin",
+      "record": "0 - 2 - 0drop",
+      "archetype": "hydreigon-b1-mega-sableye-ex-b3b"
+    },
+    {
+      "placement": 88,
+      "player_name": "BigManBlastoise69",
+      "record": "0 - 2 - 0drop",
+      "archetype": "mega-altaria-ex-b1-espeon-b3a"
+    },
+    {
+      "placement": 89,
+      "player_name": "unluckyg17",
+      "record": "0 - 2 - 0drop",
+      "archetype": "suicune-ex-a4a-blastoise-c1"
+    },
+    {
+      "placement": 90,
+      "player_name": "AmorimPedro",
+      "record": "0 - 2 - 0drop",
+      "archetype": "mega-kangaskhan-ex-b2-togekiss-c2"
+    },
+    {
+      "placement": 91,
+      "player_name": "\ud835\uddd5\ud835\udde2\ud835\uddd4\ud835\udde7| Satoru Gojo",
+      "record": "0 - 2 - 0drop",
+      "archetype": "mega-delphox-ex-c2-greninja-a1"
+    },
+    {
+      "placement": 92,
+      "player_name": "juuilan",
+      "record": "0 - 3 - 0drop",
+      "archetype": "mega-steelix-ex-b1a-indeedee-ex-b1"
+    },
+    {
+      "placement": 93,
+      "player_name": "elcorri_",
+      "record": "0 - 3 - 0drop",
+      "archetype": "mega-kangaskhan-ex-b2-piplup-ex-c2"
+    },
+    {
+      "placement": 94,
+      "player_name": "ZaGaZaGa",
+      "record": "0 - 2 - 0drop",
+      "archetype": "mega-delphox-ex-c2-greninja-a1"
+    },
+    {
+      "placement": 95,
+      "player_name": "\ud835\udde0\ud835\udde2\ud835\udde1\u2b50\ufe0f | Suede",
+      "record": "0 - 3 - 0drop",
+      "archetype": "greninja-a1-mega-absol-ex-b1"
+    },
+    {
+      "placement": 96,
+      "player_name": "tommyhp",
+      "record": "0 - 4 - 0drop",
+      "archetype": "mega-altaria-ex-b1-igglybuff-a4a"
+    },
+    {
+      "placement": 97,
+      "player_name": "albuus_00",
+      "record": "0 - 3 - 0drop",
+      "archetype": "mega-charizard-y-ex-b1a-entei-ex-a4a"
+    },
+    {
+      "placement": 98,
+      "player_name": "sleepy512pete",
+      "record": "0 - 3 - 0drop",
+      "archetype": "miraidon-ex-b3a-magnezone-b1a"
+    },
+    {
+      "placement": 99,
+      "player_name": "jnslgn",
+      "record": "0 - 1 - 0drop",
+      "archetype": "piplup-ex-lugia-ex-c2"
+    }
+  ]
+}
