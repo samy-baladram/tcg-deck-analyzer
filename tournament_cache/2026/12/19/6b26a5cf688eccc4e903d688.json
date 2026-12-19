@@ -1,0 +1,33 @@
+{
+  "tournament_id": "6b26a5cf688eccc4e903d688",
+  "name": "OTS PTCGP Team and Friends Invitational",
+  "timestamp": 1797706800000,
+  "format": "Standard",
+  "player_count": 4,
+  "players": [
+    {
+      "placement": 1,
+      "player_name": "\ud835\udcde\ud835\udce3\ud835\udce2 | \ud835\udcd4\ud835\udcf6\ud835\udceb\ud835\udcee\ud835\udcfb \ud835\udcd4\ud835\udcf5\ud835\udcf6\ud835\udcf8\ud835\udcfc",
+      "record": "2 - 1 - 0",
+      "archetype": null
+    },
+    {
+      "placement": 2,
+      "player_name": "TDL| EllieDark",
+      "record": "2 - 1 - 0",
+      "archetype": null
+    },
+    {
+      "placement": 3,
+      "player_name": "Leonard_Ferrer",
+      "record": "2 - 1 - 0",
+      "archetype": null
+    },
+    {
+      "placement": 4,
+      "player_name": "Luna Grace",
+      "record": "0 - 1 - 0drop",
+      "archetype": null
+    }
+  ]
+}
