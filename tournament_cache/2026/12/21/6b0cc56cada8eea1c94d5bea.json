@@ -1,0 +1,39 @@
+{
+  "tournament_id": "6b0cc56cada8eea1c94d5bea",
+  "name": "Women's League Pocket #22",
+  "timestamp": 1797811200000,
+  "format": "STANDARD",
+  "player_count": 5,
+  "players": [
+    {
+      "placement": 1,
+      "player_name": "Pokeparks",
+      "record": "3 - 0 - 0",
+      "archetype": "mega-altaria-ex-b1-espeon-b3a"
+    },
+    {
+      "placement": 2,
+      "player_name": "Cassmoney",
+      "record": "2 - 1 - 0",
+      "archetype": "mega-eelektross-ex-c2-eelektross-b4"
+    },
+    {
+      "placement": 3,
+      "player_name": "TDL| EllieDark",
+      "record": "1 - 2 - 0",
+      "archetype": "togekiss-c2-mega-kangaskhan-ex-b2"
+    },
+    {
+      "placement": 4,
+      "player_name": "Celestarlight",
+      "record": "0 - 3 - 0",
+      "archetype": "pikachu-ex-pawmot-c1"
+    },
+    {
+      "placement": 5,
+      "player_name": "StrawberryCrepeCookie",
+      "record": "0 - 1 - 0drop",
+      "archetype": "entei-ex-a4a-charizard-c1"
+    }
+  ]
+}
