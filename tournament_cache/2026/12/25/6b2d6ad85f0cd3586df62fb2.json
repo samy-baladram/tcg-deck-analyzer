@@ -1,0 +1,225 @@
+{
+  "tournament_id": "6b2d6ad85f0cd3586df62fb2",
+  "name": "Dark League Pop Up",
+  "timestamp": 1798167600000,
+  "format": "Standard",
+  "player_count": 36,
+  "players": [
+    {
+      "placement": 1,
+      "player_name": "PattyD",
+      "record": "8 - 1 - 0",
+      "archetype": "mega-sceptile-ex-b3-greninja-a1"
+    },
+    {
+      "placement": 2,
+      "player_name": "RekkaTherapy",
+      "record": "6 - 3 - 0",
+      "archetype": "hydreigon-b1-mega-sableye-ex-b3b"
+    },
+    {
+      "placement": 3,
+      "player_name": "\ud835\uddd5\ud835\udde2\ud835\uddd4\ud835\udde7 | Mewtwo",
+      "record": "6 - 1 - 1",
+      "archetype": "mega-mewtwo-x-ex-c1-mega-diancie-ex-b3b"
+    },
+    {
+      "placement": 4,
+      "player_name": "Polecalmer10",
+      "record": "5 - 3 - 0",
+      "archetype": "umbreon-c1-greninja-a1"
+    },
+    {
+      "placement": 5,
+      "player_name": "vampy2",
+      "record": "5 - 2 - 0",
+      "archetype": "hydreigon-mega-absol-ex-b1"
+    },
+    {
+      "placement": 6,
+      "player_name": "cassioren_poke",
+      "record": "4 - 2 - 1",
+      "archetype": "milotic-ex-b3b-lugia-ex-c2"
+    },
+    {
+      "placement": 7,
+      "player_name": "Digimonstre",
+      "record": "4 - 2 - 1",
+      "archetype": "greninja-ex-b1-greninja-a1"
+    },
+    {
+      "placement": 8,
+      "player_name": "\ud835\udc7a\ud835\udc74\ud835\udc7b | Xari",
+      "record": "4 - 3 - 0",
+      "archetype": "hydreigon-mega-absol-ex-b1"
+    },
+    {
+      "placement": 9,
+      "player_name": "Anam",
+      "record": "4 - 2 - 0",
+      "archetype": "hydreigon-b1-mega-sableye-ex-b3b"
+    },
+    {
+      "placement": 10,
+      "player_name": "TDL| EllieDark",
+      "record": "3 - 2 - 1",
+      "archetype": "dedenne-ex-b3b-indeedee-ex-b1"
+    },
+    {
+      "placement": 11,
+      "player_name": "Yut0meme",
+      "record": "3 - 2 - 1",
+      "archetype": "dedenne-ex-b3b-indeedee-ex-b1"
+    },
+    {
+      "placement": 12,
+      "player_name": "FrogEX | frappesdrinker",
+      "record": "3 - 2 - 1",
+      "archetype": "miraidon-ex-b3a-magnezone-b1a"
+    },
+    {
+      "placement": 13,
+      "player_name": "themofoss",
+      "record": "3 - 3 - 0",
+      "archetype": "mega-charizard-y-ex-b1a-entei-ex-a4a"
+    },
+    {
+      "placement": 14,
+      "player_name": "AK F",
+      "record": "3 - 3 - 0",
+      "archetype": "hydreigon-mega-absol-ex-b1"
+    },
+    {
+      "placement": 15,
+      "player_name": "Traxtar",
+      "record": "3 - 3 - 0",
+      "archetype": "mega-lucario-ex-b3-rampardos-a2"
+    },
+    {
+      "placement": 16,
+      "player_name": "ABS | Limon",
+      "record": "3 - 3 - 0",
+      "archetype": "hydreigon-mega-absol-ex-b1"
+    },
+    {
+      "placement": 17,
+      "player_name": "Faramiglio",
+      "record": "2 - 3 - 0",
+      "archetype": "suicune-ex-a4a-lugia-ex-c2"
+    },
+    {
+      "placement": 18,
+      "player_name": "AluchiTCG",
+      "record": "2 - 3 - 0",
+      "archetype": "mega-tyranitar-ex-c1"
+    },
+    {
+      "placement": 19,
+      "player_name": "Bravobravo",
+      "record": "2 - 3 - 0",
+      "archetype": "mega-sableye-ex-b3b-darkrai-ex-a2"
+    },
+    {
+      "placement": 20,
+      "player_name": "\ud835\uddd5\ud835\udde2\ud835\uddd4\ud835\udde7 | Thugs Bunny",
+      "record": "2 - 3 - 0",
+      "archetype": "dedenne-ex-b3b-indeedee-ex-b1"
+    },
+    {
+      "placement": 21,
+      "player_name": "PointBlank",
+      "record": "2 - 3 - 0",
+      "archetype": "porygon-z-b1a"
+    },
+    {
+      "placement": 22,
+      "player_name": "darktina",
+      "record": "2 - 3 - 0",
+      "archetype": "suicune-ex-a4a-baxcalibur-b2a"
+    },
+    {
+      "placement": 23,
+      "player_name": "IamCOMPLEX",
+      "record": "1 - 4 - 0",
+      "archetype": "piplup-ex-c2-greninja-ex-b1"
+    },
+    {
+      "placement": 24,
+      "player_name": "Kiddoz",
+      "record": "1 - 4 - 0",
+      "archetype": "mega-mewtwo-x-ex-c1-mega-diancie-ex-b3b"
+    },
+    {
+      "placement": 25,
+      "player_name": "Oddy",
+      "record": "1 - 4 - 0",
+      "archetype": "entei-ex-a4a-charizard-c1"
+    },
+    {
+      "placement": 26,
+      "player_name": "AsterPhoenix",
+      "record": "0 - 5 - 0",
+      "archetype": "mega-lucario-ex-b3-lucario-a2"
+    },
+    {
+      "placement": 27,
+      "player_name": "shreedom",
+      "record": "0 - 5 - 0",
+      "archetype": "mega-altaria-ex-b1-greninja-a1"
+    },
+    {
+      "placement": 28,
+      "player_name": "Baba3120",
+      "record": "1 - 3 - 0drop",
+      "archetype": "mega-charizard-y-ex-b1a-entei-ex-a4a"
+    },
+    {
+      "placement": 29,
+      "player_name": "r0zey",
+      "record": "1 - 3 - 0drop",
+      "archetype": "pidgeot-c2-rampardos-a2"
+    },
+    {
+      "placement": 30,
+      "player_name": "\ud835\uddd5\ud835\udde2\ud835\uddd4\ud835\udde7| Satoru Gojo",
+      "record": "0 - 2 - 0drop",
+      "archetype": "fuecoco-ex-c1-skeledirge-b2a"
+    },
+    {
+      "placement": 31,
+      "player_name": "Speedy_Paws",
+      "record": "1 - 3 - 0drop",
+      "archetype": "hoopa-ex-b4-venomoth-c2"
+    },
+    {
+      "placement": 32,
+      "player_name": "Jroc0208",
+      "record": "1 - 2 - 0drop",
+      "archetype": "pikachu-ex-pawmot-c1"
+    },
+    {
+      "placement": 33,
+      "player_name": "Melma",
+      "record": "0 - 2 - 0drop",
+      "archetype": "mega-mewtwo-x-ex-c1-mega-diancie-ex-b3b"
+    },
+    {
+      "placement": 34,
+      "player_name": "PGX | ADI",
+      "record": "0 - 1 - 0drop",
+      "archetype": "mega-blastoise-ex-b1a-piplup-ex-c2"
+    },
+    {
+      "placement": 35,
+      "player_name": "Yata Garasu",
+      "record": "0 - 5 - 0drop",
+      "archetype": "polteageist-c2-mega-mewtwo-x-ex-c1"
+    },
+    {
+      "placement": 36,
+      "player_name": "\ud835\uddd5\ud835\udde2\ud835\uddd4\ud835\udde7| gengR",
+      "record": "2 - 3 - 0drop",
+      "archetype": "mega-mewtwo-x-ex-c1-mega-diancie-ex-b3b"
+    }
+  ]
+}
