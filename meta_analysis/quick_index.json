@@ -1,14 +1,14 @@
 {
-  "last_updated": 1798540062,
-  "total_tournaments": 2108,
+  "last_updated": 1798569030,
+  "total_tournaments": 2110,
   "format_distribution": {
-    "Standard": 2011,
+    "Standard": 2013,
     "STANDARD": 69,
     "NOEX": 28
   },
   "date_range": {
     "earliest": "2025-04-27",
-    "latest": "2026-12-28"
+    "latest": "2026-12-29"
   },
   "top_archetypes": [
     "hydreigon-mega-absol-ex-b1",
